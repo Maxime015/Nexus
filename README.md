@@ -7,7 +7,7 @@
         Les utilisateurs peuvent publier, suivre d’autres comptes et rester informés des dernières tendances 🔥.
     </p>
 </div>
-
+ 
 ---
 
 ## 📸 Screenshots
@@ -88,9 +88,9 @@
 
 Suivez ces étapes pour installer Nexus :
 
-### 1️⃣ Cloner le dépôt
+### 1️⃣ Cloner le dépôt 
 ```bash
-git clone https://github.com/ikyawthetpaing/Nexus.git
+git clone https://github.com/Maxime015/Nexus.git
 ```
 
 ### 2️⃣ Installer les dépendances
@@ -112,7 +112,7 @@ git clone https://github.com/ikyawthetpaing/Nexus.git
 
 ## 🤝 Contribuer au Projet
 
-If you want to contribute to this project, please follow these steps:
+Les contributions sont les bienvenues :  
 
 1. Cloner le dépôt
 2. Créer une branche
