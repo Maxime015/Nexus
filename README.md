@@ -90,7 +90,7 @@ Suivez ces étapes pour installer Nexus :
 
 ### 1️⃣ Cloner le dépôt
 ```bash
-git clone https://github.com/ikyawthetpaing/nexus.git
+git clone https://github.com/ikyawthetpaing/Nexus.git
 ```
 
 ### 2️⃣ Installer les dépendances
